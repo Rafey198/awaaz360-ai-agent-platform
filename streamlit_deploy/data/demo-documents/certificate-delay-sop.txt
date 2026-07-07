@@ -1,0 +1,28 @@
+CERTIFICATE DELAY APPLICATION — DEMO EXCERPT
+
+This is a demo policy excerpt for hackathon demonstration purposes only.
+
+Education Certificate Issuance — Service Standards
+
+Institutions must issue:
+- Degree certificates within 90 days of clearance
+- Transcripts within 15 working days of request
+- Bonafide certificates within 3 working days
+
+Delay Complaint Procedure:
+1. Submit application at registrar office with receipt
+2. Request tracking number
+3. Escalate to Vice Chancellor office if delay exceeds standard
+4. HEC complaint for affiliated institutions
+
+Required for Application:
+- Student roll number
+- Copy of CNIC
+- Fee payment receipt
+- Previous application copies if re-applying
+
+Appeal Rights:
+Students may appeal rejections within 30 days with supporting evidence.
+
+HEC Escalation:
+For HEC-linked scholarships and degree verification delays.

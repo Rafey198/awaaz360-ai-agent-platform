@@ -1,0 +1,70 @@
+INDUSTRY_PROFILES = {
+    "electricity": {
+        "label": "Electricity & Energy",
+        "regulator": "NEPRA / Distribution Company",
+        "department": "Electricity Distribution Company — Customer Services",
+        "keywords": ["electricity", "bill", "meter", "nepra", "lesco", "iesco", "disconnection"],
+    },
+    "water": {
+        "label": "Water & Sanitation",
+        "regulator": "Municipal Water Department",
+        "department": "Municipal Water & Sanitation Department",
+        "keywords": ["water", "sewerage", "sanitation", "contaminated", "pani"],
+    },
+    "nadra": {
+        "label": "Identity & Civil Registration",
+        "regulator": "NADRA",
+        "department": "NADRA Regional Office — Customer Services",
+        "keywords": ["nadra", "cnic", "nicop", "b-form", "token"],
+    },
+    "education": {
+        "label": "Education Services",
+        "regulator": "HEC / Institution Administration",
+        "department": "Higher Education Commission / Institution Registrar",
+        "keywords": ["scholarship", "university", "school", "certificate", "hec"],
+    },
+    "health": {
+        "label": "Healthcare Services",
+        "regulator": "District Health Authority",
+        "department": "DHQ Hospital / District Health Authority",
+        "keywords": ["hospital", "medicine", "patient", "pharmacy", "doctor", "health"],
+    },
+    "municipal": {
+        "label": "Municipal Services",
+        "regulator": "Local Government",
+        "department": "Local Municipal Corporation",
+        "keywords": ["municipal", "garbage", "road", "drainage", "streetlight"],
+    },
+    "telecom": {
+        "label": "Telecom & Internet",
+        "regulator": "PTA / Telecom Operator",
+        "department": "Pakistan Telecommunication Company Limited",
+        "keywords": ["telecom", "internet", "ptcl", "mobile", "sim", "broadband"],
+    },
+    "other": {
+        "label": "General Public Service",
+        "regulator": "Relevant Authority",
+        "department": "Relevant Government Department",
+        "keywords": ["complaint", "public service", "government"],
+    },
+}
+
+DOC_CATEGORY_MAP = {
+    "electricity-complaint-procedure.txt": "electricity",
+    "consumer-complaint-sop.txt": "electricity",
+    "citizen-charter-sample.txt": "electricity",
+    "complaint-template.txt": "electricity",
+    "hospital-patient-rights.txt": "health",
+    "hospital-complaint-sop.txt": "health",
+    "district-health-escalation.txt": "health",
+    "medicine-refusal-template.txt": "health",
+    "water-quality-charter.txt": "water",
+    "water-escalation-sop.txt": "water",
+    "nadra-cnic-delay.txt": "nadra",
+    "nadra-escalation-sop.txt": "nadra",
+    "scholarship-appeal-template.txt": "education",
+    "certificate-delay-sop.txt": "education",
+    "telecom-consumer-charter.txt": "telecom",
+    "telecom-escalation-sop.txt": "telecom",
+    "telecom-complaint-template.txt": "telecom",
+}

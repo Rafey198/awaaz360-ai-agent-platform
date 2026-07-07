@@ -1,0 +1,25 @@
+NADRA APPLICATION STATUS ESCALATION — DEMO EXCERPT
+
+This is a demo SOP excerpt for hackathon demonstration purposes only.
+
+NADRA Application Status Escalation SOP
+
+When application exceeds standard processing time:
+
+A. First Contact
+- Provide token number at reception
+- Request tracking status printout
+
+B. Formal Complaint
+- Submit written complaint with token NAD-XXXXXX
+- Include application date and copies of submitted documents
+
+C. Investigation
+- NADRA staff verify biometric/data verification stage
+- Provide revised timeline
+
+D. Escalation
+- Complaint cell if no response in 7 days
+- Headquarters escalation if pending beyond 60 days without valid reason
+
+Citizen should maintain record of all visit dates and staff names.

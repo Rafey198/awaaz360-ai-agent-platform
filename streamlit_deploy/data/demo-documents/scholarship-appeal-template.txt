@@ -1,0 +1,32 @@
+SCHOLARSHIP APPEAL TEMPLATE — DEMO EXCERPT
+
+This is a demo appeal template for hackathon demonstration purposes only.
+
+To,
+The Scholarship Committee / Registrar
+[Institution Name]
+
+Subject: Appeal Against Scholarship Rejection — Roll No. [XXXXX]
+
+Respected Sir/Madam,
+
+I, [Student Name], roll number [2024-HEC-9912], wish to formally appeal the rejection of my scholarship application dated [Date].
+
+Grounds for Appeal:
+- I believe I meet the merit criteria as per published guidelines
+- No clear reason was provided for rejection
+- Supporting academic records are attached
+
+I request review by the appeals committee and a written decision with reasons.
+
+Attachments:
+1. Rejection notification
+2. Academic transcripts
+3. Merit calculation evidence
+
+Contact: [Phone/Email]
+
+Yours faithfully,
+[Student Name]
+
+Escalation: Institution → HEC Regional Office → HEC Headquarters → Ombudsman

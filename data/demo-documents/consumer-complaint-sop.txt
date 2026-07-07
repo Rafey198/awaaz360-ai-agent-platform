@@ -1,0 +1,40 @@
+ELECTRICITY DISTRIBUTION CONSUMER COMPLAINT SOP — DEMO EXCERPT
+
+This is a demo SOP excerpt for hackathon demonstration purposes only.
+
+Standard Operating Procedure for Consumer Complaints
+
+A. Intake
+1. Receive complaint via walk-in, helpline, email, or portal
+2. Assign unique complaint reference number
+3. Classify by category: billing, disconnection, metering, safety, other
+
+B. Document Verification
+For disconnection-after-payment cases:
+- Verify consumer number against billing system
+- Cross-check payment status in records
+- Request payment receipt if not attached
+- Note date of disconnection and duration
+
+C. Field Investigation
+- SDO may dispatch line staff to verify connection status
+- Photographic evidence of meter/disconnection may be collected
+- Consumer statement recorded
+
+D. Resolution Actions
+- Restore connection if wrongful disconnection confirmed
+- Issue written response to consumer
+- Update complaint register with outcome
+
+E. Evidence Requirements
+Strong cases typically include:
+- Copy of latest electricity bill
+- Payment receipt or bank confirmation
+- CNIC copy of consumer
+- Contact number for follow-up
+- Disconnection notice if issued
+
+F. Service Standards
+- First response: 2 working days
+- Field visit if needed: within 5 working days
+- Final resolution target: 15 working days

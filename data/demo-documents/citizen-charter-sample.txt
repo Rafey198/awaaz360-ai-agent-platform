@@ -1,0 +1,38 @@
+CITIZEN CHARTER — ELECTRICITY SERVICES — DEMO EXCERPT
+
+This is a demo citizen charter excerpt for hackathon demonstration purposes only.
+
+Our Commitment to Citizens
+
+We commit to transparent, timely, and fair resolution of electricity service complaints.
+
+Services Covered:
+- New connection applications
+- Billing disputes and corrections
+- Reconnection after payment
+- Meter reading complaints
+- Load shedding schedule information
+
+Citizen Entitlements:
+1. Right to receive itemized bill
+2. Right to challenge incorrect billing
+3. Right to restoration after cleared dues
+4. Right to escalation if complaint ignored
+5. Right to know complaint status
+
+Complaint Channels:
+- Customer service center at local subdivision office
+- 24/7 helpline
+- Online complaint form
+- Email to customer services
+
+Expected Timelines:
+- Billing dispute: 7 days
+- Reconnection after payment verification: 24-48 hours
+- General complaints: 15 days
+
+What Citizens Must Provide:
+- Valid consumer/reference number
+- Contact phone number
+- Copy of relevant bill or receipt
+- Clear description of issue with dates

@@ -1,0 +1,19 @@
+MUNICIPAL WATER COMPLAINT ESCALATION — DEMO EXCERPT
+
+This is a demo policy excerpt for hackathon demonstration purposes only.
+
+Municipal Water Complaint Escalation Procedure
+
+Step 1: Lodge complaint at local municipal water office with address and photos
+Step 2: Request inspection and water sample testing
+Step 3: If no action within 7 days, escalate to Town Municipal Officer
+Step 4: If still unresolved, escalate to District Commissioner with health impact documentation
+
+Emergency Tanker Request:
+Available for areas with complete supply failure or confirmed contamination affecting vulnerable populations.
+
+Evidence Strength:
+Strong cases include photos, lab reports, medical certificates, and multiple neighbor complaints.
+
+Service Standard:
+Contamination complaints with health symptoms: inspection within 48 hours.

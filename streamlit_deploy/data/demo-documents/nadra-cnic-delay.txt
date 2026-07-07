@@ -1,0 +1,28 @@
+NADRA CNIC DELAY COMPLAINT — DEMO EXCERPT
+
+This is a demo policy excerpt for hackathon demonstration purposes only.
+
+NADRA Service Standards — CNIC Application
+
+Standard Processing Time:
+- Normal application: 31 days
+- Urgent/Mobile service: as per facility
+
+Citizen Rights:
+- Right to know application status with token number
+- Right to written explanation for delays beyond standard timeline
+- Right to lodge complaint at regional office and NADRA helpline
+
+Complaint Procedure:
+1. Visit NADRA regional office with application token (e.g., NAD-XXXXXX)
+2. Request status update and expected completion date
+3. If delay exceeds 45 days without explanation, lodge formal complaint
+4. Escalate to NADRA complaint cell and headquarters
+
+Required Documents:
+- NADRA application token/receipt
+- CNIC form copies
+- Previous correspondence
+
+Escalation Path:
+Regional Office → NADRA Complaint Cell (7899) → NADRA Headquarters

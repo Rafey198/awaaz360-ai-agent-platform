@@ -1,0 +1,24 @@
+TELECOM COMPLAINT TEMPLATE — DEMO EXCERPT
+
+This is a demo policy excerpt for hackathon demonstration purposes only.
+
+Subject: Complaint Regarding Prolonged Internet Outage and Unfair Billing
+
+Respected Officer,
+I am a broadband subscriber facing continuous service outage while billing continues. Please register my complaint and initiate restoration plus billing adjustment.
+
+Mandatory details:
+- Subscriber name and contact number
+- Account/connection number
+- Complaint reference number
+- Area/location
+- Outage start date and duration
+- Amount billed during outage period
+
+Requested actions:
+1. Immediate service restoration
+2. Written acknowledgment with complaint reference
+3. Pro-rata billing adjustment or credit note
+4. Escalation note if unresolved within standard timeline
+
+Attachments: bill copy, payment proof, complaint screenshots.

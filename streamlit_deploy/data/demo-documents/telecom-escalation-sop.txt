@@ -1,0 +1,23 @@
+TELECOM ESCALATION SOP — DEMO EXCERPT
+
+This is a demo policy excerpt for hackathon demonstration purposes only.
+
+1. First Response
+Operator customer care must log complaint with unique reference number and share expected resolution time.
+
+2. Required Evidence
+- Account/connection number
+- Complaint reference (e.g., PT-77821)
+- Outage dates and area details
+- Screenshots of router status or speed test if available
+- Latest bill and payment proof
+
+3. Resolution Timeline
+- Priority restoration for business/residential broadband outages: target within 72 hours
+- Billing adjustment review within 7 working days after service restoration
+
+4. PTA Escalation Trigger
+Escalate to PTA if:
+- No restoration after repeated follow-ups
+- Billing charged without service delivery
+- No written response within service standard timeline

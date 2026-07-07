@@ -1,0 +1,32 @@
+MEDICINE REFUSAL COMPLAINT TEMPLATE — DEMO EXCERPT
+
+This is a demo complaint template for hackathon demonstration purposes only.
+
+To,
+The Medical Superintendent / Hospital Complaint Desk
+[Hospital Name]
+
+Subject: Complaint Regarding Refusal of Prescribed Medicine — Patient ID [HSP-XXXXX]
+
+Respected Sir/Madam,
+
+I, [Name], wish to lodge a formal complaint regarding the refusal of prescribed medicine at your hospital pharmacy on [Date].
+
+Patient Details:
+- Patient ID: [HSP-55991]
+- OPD Token: [OPD-88421]
+- Prescribing Doctor: [Name/Department]
+
+Despite a valid prescription, pharmacy staff refused to dispense medicine and directed us to purchase from a private pharmacy at a cost of PKR [Amount].
+
+I request immediate investigation, corrective action, and guidance on reimbursement if hospital policy was violated.
+
+Attachments:
+1. Prescription copy
+2. OPD token slip
+3. Private pharmacy receipt
+
+Contact: [Phone Number]
+
+Yours faithfully,
+[Complainant Name]

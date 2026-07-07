@@ -1,0 +1,34 @@
+WATER QUALITY COMPLAINT — CITIZEN CHARTER — DEMO EXCERPT
+
+This is a demo citizen charter excerpt for hackathon demonstration purposes only.
+
+Municipal Water Services — Citizen Charter
+
+Citizens have the right to:
+1. Receive clean, safe drinking water
+2. Lodge complaints about contaminated or discolored water
+3. Request emergency water supply (tanker) during outages
+4. Receive inspection within 48 hours of complaint
+
+Complaint Channels:
+- Municipal water department helpline
+- Walk-in at local municipal office
+- Online complaint portal
+
+Required Information:
+- Exact address and block/area
+- Duration of problem
+- Photos of contaminated water if possible
+- Medical records if health impact reported
+
+Response Timeline:
+- Acknowledgment: 24 hours
+- Field inspection: 48-72 hours
+- Lab testing if needed: 5-7 days
+- Resolution target: 15 days
+
+Escalation:
+Municipal Water Department → Town Municipal Officer → District Commissioner
+
+Health Priority:
+Reports of illness linked to water supply receive high priority inspection.

@@ -1,0 +1,38 @@
+NEPRA ELECTRICITY CONSUMER COMPLAINT PROCEDURE — DEMO EXCERPT
+
+This is a demo policy excerpt for hackathon demonstration purposes only.
+
+1. Consumer Rights
+Every electricity consumer has the right to lodge a complaint regarding billing errors, unauthorized disconnection, delayed restoration, and poor customer service.
+
+2. Complaint Registration
+Complaints may be registered through:
+- Distribution company customer service center
+- NEPRA online complaint portal
+- Written application to Sub-Divisional Officer (SDO)
+
+3. Required Information
+When filing a complaint, consumers should provide:
+- Consumer number or reference number
+- Name and contact details
+- Area/location of connection
+- Nature of complaint with dates
+- Supporting documents (bill copy, payment receipt)
+
+4. Disconnection Disputes
+If a consumer claims the bill has been paid but connection remains disconnected:
+- Submit payment receipt or bank transaction proof
+- Reference the billing month and amount paid
+- SDO must verify payment status within 3 working days
+- Illegal disconnection may attract penalty under applicable regulations
+
+5. Timeline
+- Acknowledgment within 48 hours
+- Investigation within 7 working days
+- Resolution or interim response within 15 working days
+
+6. Escalation
+If unresolved at SDO level:
+- Escalate to Executive Engineer
+- Further escalate to NEPRA complaint management
+- Consumer may request hearing for persistent issues

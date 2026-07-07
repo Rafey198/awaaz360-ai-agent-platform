@@ -1,0 +1,20 @@
+TELECOM CONSUMER CHARTER — DEMO EXCERPT
+
+This is a demo policy excerpt for hackathon demonstration purposes only.
+
+1. Service Quality Rights
+Telecom and broadband subscribers have the right to reliable internet, voice, and billing transparency from licensed operators including PTCL and mobile broadband providers.
+
+2. Outage Complaints
+If internet or landline service remains unavailable for more than 24 hours:
+- Register complaint with operator helpline or customer center
+- Provide account number, complaint reference, and outage start date
+- Operator should acknowledge within 24 hours and provide restoration timeline
+
+3. Billing Disputes During Outage
+Consumers should not be charged for full monthly service if prolonged outage is verified.
+- Request pro-rata billing adjustment or credit note
+- Submit complaint reference and payment proof
+
+4. Escalation
+Unresolved complaints may be escalated to PTA Consumer Protection Cell with complete complaint history.

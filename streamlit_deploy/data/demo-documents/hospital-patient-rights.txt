@@ -1,0 +1,32 @@
+PUBLIC HOSPITAL PATIENT RIGHTS — DEMO EXCERPT
+
+This is a demo policy excerpt for hackathon demonstration purposes only.
+
+1. Patient Rights at Public Hospitals
+Every patient has the right to receive prescribed medicines from the hospital pharmacy when included in the treatment plan and when stock is available.
+
+2. Medicine Dispensing
+- Pharmacy must dispense medicines listed on a valid doctor's prescription
+- If medicine is unavailable, staff must document shortage and provide alternatives per hospital policy
+- Patients must not be directed to private pharmacies without documented medical justification
+
+3. Complaint Procedure
+Patients may lodge complaints regarding:
+- Refusal of prescribed medicine without valid reason
+- Rude behavior by pharmacy or hospital staff
+- Overcharging or forced private purchase
+
+4. Required Information for Complaint
+- Patient ID / hospital registration number
+- OPD or ward token number
+- Prescription copy
+- Receipt if medicines purchased privately
+- Date and time of incident
+
+5. Response Timeline
+- Acknowledgment within 24 hours
+- Investigation within 5 working days
+- Written response within 10 working days
+
+6. Escalation
+Hospital Complaint Desk → Medical Superintendent → District Health Authority → Provincial Health Department

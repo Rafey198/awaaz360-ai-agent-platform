@@ -1,0 +1,25 @@
+DISTRICT HEALTH ESCALATION — DEMO EXCERPT
+
+This is a demo policy excerpt for hackathon demonstration purposes only.
+
+District Health Authority — Complaint Escalation Procedure
+
+When a hospital-level complaint is not resolved within 10 working days, citizens may escalate to the District Health Authority.
+
+Escalation Requirements:
+- Copy of hospital complaint reference
+- All supporting documents (prescription, token, receipts)
+- Timeline of follow-up attempts
+- Contact details of complainant
+
+Authority Powers:
+- Direct hospital to investigate
+- Order reimbursement for wrongful charges
+- Initiate disciplinary proceedings against staff
+
+Contact:
+District Health Office — Public Complaints Cell
+Expected response: 7-15 working days
+
+Patient Rights Reminder:
+Public hospitals must provide essential medicines as per WHO essential medicines list when prescribed and in stock.

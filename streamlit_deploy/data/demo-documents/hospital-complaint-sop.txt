@@ -1,0 +1,32 @@
+HOSPITAL COMPLAINT SOP — MEDICINE REFUSAL — DEMO EXCERPT
+
+This is a demo SOP excerpt for hackathon demonstration purposes only.
+
+Standard Operating Procedure: Pharmacy Medicine Refusal Complaints
+
+A. Intake
+1. Receive complaint at hospital complaint desk or patient affairs office
+2. Register complaint with unique reference number
+3. Classify: medicine refusal, stock shortage, behavior, billing
+
+B. Verification
+- Verify prescription validity and date
+- Check pharmacy stock records for prescribed medicines
+- Interview pharmacy staff and patient/attendant
+- Review CCTV or counter records if available
+
+C. Resolution
+- If wrongful refusal confirmed: dispense medicine or reimburse documented private purchase
+- Issue written apology and corrective action notice to staff
+- Update pharmacy SOP compliance register
+
+D. Escalation Timeline
+- Complaint desk: same day acknowledgment
+- Medical Superintendent review: 3 working days
+- District Health Authority: if unresolved in 10 days
+
+E. Evidence Required
+- Valid prescription
+- OPD/ward token
+- Private pharmacy receipt if applicable
+- Patient ID card copy
